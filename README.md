@@ -2,6 +2,7 @@
 ## Quantified Revenue Optimization Through Behavioral Customer Intelligence
 
 ---
+![Customer Count per Segment](1.png)
 
 ## Executive Summary
 
